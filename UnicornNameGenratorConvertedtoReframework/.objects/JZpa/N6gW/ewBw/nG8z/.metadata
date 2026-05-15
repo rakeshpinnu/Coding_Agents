@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Daffodil Crystal-Dazzler",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "nG8zBqDyLUqop4RAhpJ3KQ",
+  "Reference": "3f_y2cST_kmQnWP7UvN4Ew/nG8zBqDyLUqop4RAhpJ3KQ",
+  "ParentRef": "3f_y2cST_kmQnWP7UvN4Ew/ewBwWwpzL06jRWs6I5KtSw",
+  "Created": "2026-05-13T15:44:28.9099511Z",
+  "Updated": "2026-05-13T15:44:28.9099511Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

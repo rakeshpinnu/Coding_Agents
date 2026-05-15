@@ -1,0 +1,14 @@
+﻿{
+  "Name": "What month is your birt…",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "VXXjcuEznkuJhg5xxOTNmA",
+  "Reference": "3f_y2cST_kmQnWP7UvN4Ew/VXXjcuEznkuJhg5xxOTNmA",
+  "ParentRef": "3f_y2cST_kmQnWP7UvN4Ew/ewBwWwpzL06jRWs6I5KtSw",
+  "Created": "2026-05-13T17:20:23.9893753Z",
+  "Updated": "2026-05-13T17:20:23.9893753Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
